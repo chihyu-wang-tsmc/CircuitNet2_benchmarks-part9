@@ -45,14 +45,14 @@ CircuitNet-N14/raw_data/DEF/zero-riscy-part-ad	4872263888	01002247697acfceffa1a2
 CircuitNet-N14/raw_data/N14.lef	3466406	85d546b65606502fe2fda485543d6c9bda7e62be511f840e7019fbe6be857f5f	git-oid-verified	part1
 CircuitNet-N14/raw_data/netlist.tar.gz	148311967	74a459753e8a754d654c0ed29bf8f8e543fd4e657595e6c46ae9650017f0339d	lfs-verified	part1:00-02
 CircuitNet-N14/raw_data/rtls.tar.gz	8487705	2f95da68ddfbc7be512d7b482985a61c0286b6e1b470e9c0c1c808fef38763d7	lfs-verified	part1
-CircuitNet-N14/routability_features/RISCY-FPU.tar.gz	6295286066	c54a5998c7654c5cee2fc42c5a0543ea0cf5350ebd3b327a5635420ccb510455	not-downloaded	-
-CircuitNet-N14/routability_features/RISCY.tar.gz	4925519091	4e40b4ddabc223bd04417c9e61d7bb98d0f07ad6a59b574505b884da22b30d6f	not-downloaded	-
-CircuitNet-N14/routability_features/Vortex-large.tar.gz	2435656980	c53b67859cb0cc79a3b17b52f371d0c5c591b2dcaef0b7c8804706943bae506a	not-downloaded	-
+CircuitNet-N14/routability_features/RISCY-FPU.tar.gz	6295286066	c54a5998c7654c5cee2fc42c5a0543ea0cf5350ebd3b327a5635420ccb510455	lfs-verified	part22:000-009 part23:010-019 part24:020-029 part25:030-039 part26:040-049 part27:050-059 part28:060-069 part29:070-079 part30:080-089 part31:090-099 part32:100-109 part33:110-119 part34:120-122
+CircuitNet-N14/routability_features/RISCY.tar.gz	4925519091	4e40b4ddabc223bd04417c9e61d7bb98d0f07ad6a59b574505b884da22b30d6f	lfs-verified	part12:00-09 part13:10-19 part14:20-29 part15:30-39 part16:40-49 part17:50-59 part18:60-69 part19:70-79 part20:80-89 part21:90-95
+CircuitNet-N14/routability_features/Vortex-large.tar.gz	2435656980	c53b67859cb0cc79a3b17b52f371d0c5c591b2dcaef0b7c8804706943bae506a	lfs-verified	part47:00-09 part48:10-19 part49:20-29 part50:30-39 part51:40-47
 CircuitNet-N14/routability_features/Vortex-small.tar.gz	426959386	6606bf78b3dabfac65d5c8f5917e5d5d95c2ce6bece1959f62f46253c6f0c918	lfs-verified	part2:00-08
-CircuitNet-N14/routability_features/nvdla-large.tar.gz	4462461331	69c83b2a26d6a77f4ed157d8d90e8e57b60aa96bdcf1db33b06e6cf7600e2ff6	not-downloaded	-
-CircuitNet-N14/routability_features/nvdla-small.tar.gz	1237003539	254967f35274b2ff37987df95195403c969148acb203a0dcd6b572b65729826e	not-downloaded	-
-CircuitNet-N14/routability_features/openc910-1.tar.gz	1866677672	cd6e16e5883d06fd92003f791b39169a2d82b5b474829ae3897dffdd4f54095b	not-downloaded	-
-CircuitNet-N14/routability_features/zero-riscy.tar.gz	3914477627	26aac0f6b2768587153eeae601bea83b56791fbb8d8d8507cb38b659ebfc7ea4	not-downloaded	-
+CircuitNet-N14/routability_features/nvdla-large.tar.gz	4462461331	69c83b2a26d6a77f4ed157d8d90e8e57b60aa96bdcf1db33b06e6cf7600e2ff6	lfs-verified	part55:00-09 part56:10-19 part57:20-29 part58:30-39 part59:40-49 part60:50-59 part61:60-69 part62:70-79 part63:80-86
+CircuitNet-N14/routability_features/nvdla-small.tar.gz	1237003539	254967f35274b2ff37987df95195403c969148acb203a0dcd6b572b65729826e	lfs-verified	part52:00-09 part53:10-19 part54:20-24
+CircuitNet-N14/routability_features/openc910-1.tar.gz	1866677672	cd6e16e5883d06fd92003f791b39169a2d82b5b474829ae3897dffdd4f54095b	lfs-verified	part43:00-09 part44:10-19 part45:20-29 part46:30-36
+CircuitNet-N14/routability_features/zero-riscy.tar.gz	3914477627	26aac0f6b2768587153eeae601bea83b56791fbb8d8d8507cb38b659ebfc7ea4	lfs-verified	part35:00-09 part36:10-19 part37:20-29 part38:30-39 part39:40-49 part40:50-59 part41:60-69 part42:70-76
 CircuitNet-N14/timing_features/README.md	271	76ac1fd680d3fb7787f182471951dda0e5b1258ffcf7007fe0fc1f563203f45b	git-oid-verified	part6
 CircuitNet-N14/timing_features/RISCY-FPU-part-aa	21474836480	9ab40ddfda31bf07743a4506336aacd4096f4f2033dd06a31500b3ef55020285	not-downloaded	-
 CircuitNet-N14/timing_features/RISCY-FPU-part-ab	21474836480	3b0799abc30ac36e4675114cb2e27b6a2b48145c7abb00cffa8f28cf9b4994d3	not-downloaded	-
