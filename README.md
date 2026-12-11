@@ -48,6 +48,8 @@ CircuitNet 2.0 是 ICLR 2024 論文 [CircuitNet 2.0: An Advanced Dataset for Pro
 
 其他 7 個設計的 IR drop、graph、時序三類特徵（約 304.1 GB）和全部 DEF（約 233.3 GB），共約 537.4 GB。需要時照 `MANIFEST.tsv` 的路徑從 Hugging Face 下載，再用裡面的 SHA-256 核對。Hugging Face 的 `.gitattributes`（只是 LFS 設定）也沒收。
 
+其中 place 後的 DEF（8 個設計共 10,790 個，壓縮後約 44.5 GB）另外放在 [CircuitNet2_placeDEF-part1](https://github.com/chihyu-wang-tsmc/CircuitNet2_placeDEF-part1)～[part96](https://github.com/chihyu-wang-tsmc/CircuitNet2_placeDEF-part96)，還原方式見那邊的 README；detailed route 後的 DEF 仍沒有收錄。
+
 ## 各 repo 內容
 
 | Repo | 內容 | 大小 |
